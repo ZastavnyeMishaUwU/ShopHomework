@@ -1,0 +1,28 @@
+﻿@model ShopHomework.Models.Shop
+
+@{
+    ViewData["Title"] = "Форма магазину";
+}
+
+<h1>Форма магазину</h1>
+
+@using (Html.BeginForm("Result", "Shops", FormMethod.Post))
+{
+    <p>
+        @Html.LabelFor(model => model.Name, "Назва магазину")
+        <br />
+        @Html.TextBoxFor(model => model.Name)
+        <br />
+        @Html.ValidationMessageFor(model => model.Name)
+    </p>
+
+    <p>
+        @Html.LabelFor(model => model.City, "Місто")
+        <br />
+        @Html.TextBoxFor(model => model.City)
+        <br />
+        @Html.ValidationMessageFor(model => model.City)
+    </p>
+
+    <button type="submit">Надіслати</button>
+}

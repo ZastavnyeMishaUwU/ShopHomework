@@ -1,0 +1,19 @@
+﻿@model ShopHomework.Models.Shop
+
+@{
+    ViewData["Title"] = "Результат";
+}
+
+<h1>Результат</h1>
+
+<p>
+    <b>Назва магазину:</b> @Model.Name
+</p>
+
+<p>
+    <b>Місто:</b> @Model.City
+</p>
+
+<p>
+    @Html.ActionLink("Повернутися на головну сторінку", "Index", "Home")
+</p>
